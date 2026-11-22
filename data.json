@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastCheck": "2026-11-15T11:26:40.791Z",
-    "nextCheck": "2026-11-22T11:00:00.000Z",
+    "lastCheck": "2026-11-22T11:26:40.789Z",
+    "nextCheck": "2026-11-29T11:00:00.000Z",
     "generator": "esti-check-gs",
     "source": "https://www.esti.admin.ch/fr/documentation/directives-esti/directives-esti"
   },
@@ -327,7 +327,7 @@
       "num": "508",
       "ver": "0326",
       "titre": "Installations électriques dans les constructions de protection civile",
-      "url": "",
+      "url": "/inhalte/ESTI_508_0326_FR.pdf",
       "icone": "abri",
       "mots": [
         "protection civile",
